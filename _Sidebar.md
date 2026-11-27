@@ -9,3 +9,4 @@
   - [[Encryption]]
   - [[Env]]
   - [[Form]]
+  - [[i18n]]
