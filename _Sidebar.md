@@ -15,3 +15,5 @@
   - [[Performance]]
   - [[Store]]
   - [[Utilities]]
+- **Language Support**
+  - [[TypeScript]]
