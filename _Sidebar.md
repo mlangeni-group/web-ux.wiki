@@ -6,3 +6,4 @@
   - [[Bootstrap]]
   - [[Cookies]]
   - [[DOM]]
+  - [[Encryption]]
