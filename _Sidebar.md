@@ -5,3 +5,4 @@
   - [[Ajax]]
   - [[Bootstrap]]
   - [[Cookies]]
+  - [[DOM]]
