@@ -11,3 +11,4 @@
   - [[Form]]
   - [[i18n]]
   - [[Loader]]
+  - [[Logging]]
